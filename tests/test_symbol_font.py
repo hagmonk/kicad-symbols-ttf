@@ -88,11 +88,15 @@ def _launch_headless_chrome_page(
     startup_timeout_s: float = 10.0,
 ) -> tuple[subprocess.Popen[bytes], str]:
     """Start headless Chrome with file-backed stderr and bounded startup failure cleanup."""
+    env = os.environ.copy()
+    if sys.platform.startswith("linux"):
+        env["DBUS_SESSION_BUS_ADDRESS"] = "/dev/null"
     with stderr_log.open("wb") as err_fh:
         proc = subprocess.Popen(
             cmd,
             stdout=subprocess.DEVNULL,
             stderr=err_fh,
+            env=env,
         )
 
     deadline = time.monotonic() + startup_timeout_s
@@ -997,7 +1001,17 @@ def test_specimen_browser_local_file_rendered_responsive_ax_and_clipboard(
             "--headless=new",
             "--ozone-platform=headless",
             "--disable-gpu",
-            *([ "--no-sandbox", "--disable-dev-shm-usage" ] if sys.platform.startswith("linux") else []),
+            *(
+                [
+                    "--no-sandbox",
+                    "--disable-dev-shm-usage",
+                    "--disable-dbus",
+                    "--password-store=basic",
+                ]
+                if sys.platform.startswith("linux")
+                else []
+            ),
+            "--use-mock-keychain",
             "--no-first-run",
             "--no-default-browser-check",
             "--window-size=1280,900",
@@ -1007,7 +1021,7 @@ def test_specimen_browser_local_file_rendered_responsive_ax_and_clipboard(
         ],
         user_data_dir=user_data_dir,
         stderr_log=stderr_log,
-        startup_timeout_s=10.0,
+        startup_timeout_s=25.0,
     )
     try:
         cdp = _MinimalCDPClient(page_ws)
