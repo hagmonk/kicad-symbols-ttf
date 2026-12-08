@@ -4,6 +4,11 @@ Deterministic TrueType (`.ttf`) compiler that turns KiCad's stock `.kicad_sym` l
 
 Instead of dumping thousands of part-specific manufacturer footprints into a font, `kicad-symbols-ttf` compiles one canonical schematic glyph per electrical concept (US/IEEE primary + IEC variants where conventions differ, circled discrete transistors + `*_bare` uncircled variants, and generic IC packages).
 
+## Live Interactive Specimen & Font Download
+
+- **[Browse Interactive Specimen & Live OpenType Ligature Playground](https://hagmonk.github.io/kicad-symbols-ttf/)** — search all 141 schematic symbols, test live word-ligature typing in the browser, and click any card to copy its glyph.
+- **[Download `KiCadSymbols.ttf`](https://hagmonk.github.io/kicad-symbols-ttf/KiCadSymbols.ttf)** · **[`glyphs.json` metadata](https://hagmonk.github.io/kicad-symbols-ttf/glyphs.json)**
+
 ## Highlights
 
 - **141 curated schematic glyphs** across 7 categories:

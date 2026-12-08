@@ -835,6 +835,8 @@ def test_specimen_html_self_contained(compiled_bundle) -> None:
     assert "sym_nmos" not in html_text
     assert "N-Channel MOSFET" in html_text
     assert "<h1>KiCad Symbols</h1>" in html_text
+    assert 'href="KiCadSymbols.ttf" download="KiCadSymbols.ttf"' in html_text
+    assert 'href="glyphs.json" download="glyphs.json"' in html_text
 
 
 @pytest.mark.native
@@ -995,6 +997,7 @@ def test_specimen_browser_local_file_rendered_responsive_ax_and_clipboard(
             "--headless=new",
             "--ozone-platform=headless",
             "--disable-gpu",
+            *([ "--no-sandbox", "--disable-dev-shm-usage" ] if sys.platform.startswith("linux") else []),
             "--no-first-run",
             "--no-default-browser-check",
             "--window-size=1280,900",

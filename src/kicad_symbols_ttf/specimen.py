@@ -98,6 +98,8 @@ def render_specimen_html(catalog: Catalog, result: BuildResult) -> str:
             f"</section>"
         )
 
+    ps_stem = "".join(ch for ch in catalog.font_family if ch.isalnum()) or "KiCadSymbols"
+    ttf_filename = html.escape(f"{ps_stem}.ttf", quote=True)
     fam = html.escape(catalog.font_family)
     return f"""<!doctype html>
 <html lang="en">
@@ -149,6 +151,37 @@ header {{
 }}
 h1 {{ margin: 0 0 0.35rem; font-size: 1.75rem; letter-spacing: -0.02em; }}
 .sub {{ color: var(--muted); font-size: 0.95rem; margin: 0; }}
+.header-actions {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+}}
+.dl-btn {{
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.85rem;
+  border-radius: 7px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--accent);
+  color: #ffffff;
+  border: 1px solid transparent;
+}}
+@media (prefers-color-scheme: dark) {{
+  .dl-btn {{ color: #0c111b; }}
+}}
+.dl-btn.secondary {{
+  background: var(--panel);
+  color: var(--ink);
+  border-color: var(--border);
+}}
+.dl-btn:hover {{ filter: brightness(1.06); border-color: var(--accent); }}
+.dl-btn:focus-visible {{
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}}
 .toolbar {{
   max-width: 1280px;
   margin: 0 auto 1.75rem;
@@ -321,6 +354,10 @@ h2 .count {{ color: var(--muted); font-weight: 400; font-size: 0.92rem; }}
 <header>
   <h1>{fam}</h1>
   <p class="sub">{len(result.glyphs)} curated generic KiCad schematic symbols &middot; OpenType word ligatures + Private Use Area + Unicode technical codepoints &middot; select or press Enter on any card to copy glyph</p>
+  <div class="header-actions">
+    <a class="dl-btn" href="{ttf_filename}" download="{ttf_filename}">Download {ttf_filename}</a>
+    <a class="dl-btn secondary" href="glyphs.json" download="glyphs.json">glyphs.json</a>
+  </div>
 </header>
 <div class="toolbar">
   <div class="box">

@@ -10,6 +10,10 @@ dependencies = [
     "skia-pathops==0.9.2",
 ]
 
+[project.urls]
+Homepage = "https://hagmonk.github.io/kicad-symbols-ttf/"
+Repository = "https://github.com/hagmonk/kicad-symbols-ttf"
+
 [project.scripts]
 kicad-symbols-ttf = "kicad_symbols_ttf.cli:main"
 
