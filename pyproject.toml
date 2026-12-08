@@ -1,0 +1,30 @@
+[project]
+name = "kicad-symbols-ttf"
+version = "1.3.0"
+description = "Compile curated generic electrical schematic symbols from KiCad libraries into a crisp TrueType (.ttf) font with OpenType word ligatures"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "fonttools==4.69.1",
+    "skia-pathops==0.9.2",
+]
+
+[project.scripts]
+kicad-symbols-ttf = "kicad_symbols_ttf.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.8"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "kicad_symbols_ttf"
+
+[dependency-groups]
+dev = ["pytest>=9", "ruff>=0.15"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+markers = ["native: requires installed macOS CoreText, Headless Chrome, or KiCad stock libraries"]

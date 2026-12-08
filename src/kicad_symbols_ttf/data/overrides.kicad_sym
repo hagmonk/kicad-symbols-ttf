@@ -1,0 +1,3197 @@
+(kicad_symbol_lib
+(version 20231120)
+(generator "kicad-symbols-ttf")
+	(symbol "Q_NIGBT_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "Q"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Q_NIGBT_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Single-arrow enhancement N-channel IGBT matching Q_NPN proportions"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "Q_NIGBT_Clean_0_1"
+			(circle
+(center 1.016 0)
+(radius 2.845)
+				(stroke
+(width 0.254)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.54 0)
+(xy -0.127 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -0.127 1.905)
+(xy -0.127 -1.905)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.635 1.905)
+(xy 0.635 -1.905)
+				)
+				(stroke
+(width 0.508)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.635 0.635)
+(xy 2.54 2.54)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.635 -0.635)
+(xy 2.54 -2.54)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.27 -1.778)
+(xy 1.778 -1.27)
+(xy 2.286 -2.286)
+(xy 1.27 -1.778)
+				)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+		)
+		(symbol "Q_NIGBT_Clean_1_1"
+			(pin input line
+(at -5.08 0 0)
+(length 4.953)
+				(name "G"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 2.54 5.08 270)
+(length 2.54)
+				(name "C"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 2.54 -5.08 90)
+(length 2.54)
+				(name "E"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Thermistor_NTC_US_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "TH"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Thermistor_NTC_US_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "US/IEEE NTC thermistor with diagonal sensing plateau and -t° label"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "Thermistor_NTC_US_Clean_0_1"
+			(polyline
+				(pts
+(xy 0 3.81)
+(xy 0 2.286)
+(xy 1.016 1.905)
+(xy -1.016 1.143)
+(xy 1.016 0.381)
+(xy -1.016 -0.381)
+(xy 1.016 -1.143)
+(xy -1.016 -1.905)
+(xy 0 -2.286)
+(xy 0 -3.81)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.905 2.413)
+(xy -1.905 1.397)
+(xy 1.905 -1.778)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(text "-t°"
+(at -2.25 -1.55 0)
+				(effects
+					(font
+(size 1.25641 1.25641)
+					)
+				)
+			)
+		)
+		(symbol "Thermistor_NTC_US_Clean_1_1"
+			(pin passive line
+(at 0 3.81 270)
+(length 1.524)
+				(name "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 0 -3.81 90)
+(length 1.524)
+				(name "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Thermistor_PTC_US_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "TH"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Thermistor_PTC_US_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "US/IEEE PTC thermistor with diagonal sensing plateau and +t° label"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "Thermistor_PTC_US_Clean_0_1"
+			(polyline
+				(pts
+(xy 0 3.81)
+(xy 0 2.286)
+(xy 1.016 1.905)
+(xy -1.016 1.143)
+(xy 1.016 0.381)
+(xy -1.016 -0.381)
+(xy 1.016 -1.143)
+(xy -1.016 -1.905)
+(xy 0 -2.286)
+(xy 0 -3.81)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.905 2.413)
+(xy -1.905 1.397)
+(xy 1.905 -1.778)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(text "+t°"
+(at -2.25 -1.55 0)
+				(effects
+					(font
+(size 1.25641 1.25641)
+					)
+				)
+			)
+		)
+		(symbol "Thermistor_PTC_US_Clean_1_1"
+			(pin passive line
+(at 0 3.81 270)
+(length 1.524)
+				(name "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 0 -3.81 90)
+(length 1.524)
+				(name "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Varistor_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "RV"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Varistor_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "IEC voltage-dependent resistor with non-overlapping U mark"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "Varistor_Clean_0_1"
+			(polyline
+				(pts
+(xy -1.905 2.54)
+(xy -1.905 1.27)
+(xy 1.905 -1.27)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(rectangle
+(start -1.016 -2.54)
+(end 1.016 2.54)
+				(stroke
+(width 0.254)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(text "U"
+(at -2.2 -1.55 0)
+				(effects
+					(font
+(size 1.15 1.15)
+					)
+				)
+			)
+		)
+		(symbol "Varistor_Clean_1_1"
+			(pin passive line
+(at 0 3.81 270)
+(length 1.27)
+				(name "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 0 -3.81 90)
+(length 1.27)
+				(name "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Relay_SPST_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "K"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Relay_SPST_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Unboxed schematic SPST-NO relay with 4 linkage dashes"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "Relay_SPST_Clean_0_1"
+			(rectangle
+(start -6.985 2.413)
+(end -2.54 -2.413)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -6.985 -2.413)
+(xy -2.54 2.413)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -4.7625 2.413)
+(xy -4.7625 4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -4.7625 -2.413)
+(xy -4.7625 -4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.96 0)
+(xy -1.24 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -0.68 0)
+(xy 0.04 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.6 0)
+(xy 1.32 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.88 0)
+(xy 2.6 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 4.064 -2.413)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 4.064 -2.8702)
+(xy 4.064 -4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 5.842 2.413)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 5.842 2.8702)
+(xy 5.842 4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 3.91 -1.98)
+(xy 2.413 2.54)
+				)
+				(stroke
+(width 0.508)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+		(symbol "Relay_SPST_Clean_1_1"
+			(pin passive line
+(at -4.7625 4.318 270)
+(length 1.905)
+				(name "A1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at -4.7625 -4.318 90)
+(length 1.905)
+				(name "A2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 4.064 -4.318 90)
+(length 1.4478)
+				(name "COM"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 5.842 4.318 270)
+(length 1.4478)
+				(name "NO"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Relay_SPDT_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "K"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Relay_SPDT_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Unboxed schematic SPDT relay with 4 linkage dashes"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "Relay_SPDT_Clean_0_1"
+			(rectangle
+(start -6.985 2.413)
+(end -2.54 -2.413)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -6.985 -2.413)
+(xy -2.54 2.413)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -4.7625 2.413)
+(xy -4.7625 4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -4.7625 -2.413)
+(xy -4.7625 -4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.96 0)
+(xy -1.24 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -0.68 0)
+(xy 0.04 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.6 0)
+(xy 1.32 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.88 0)
+(xy 2.6 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 4.064 -2.413)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 4.064 -2.8702)
+(xy 4.064 -4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 5.842 2.413)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 5.842 2.8702)
+(xy 5.842 4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.286 2.413)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.286 2.8702)
+(xy 2.286 4.318)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 3.9 -1.98)
+(xy 2.46 1.99)
+				)
+				(stroke
+(width 0.508)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+		(symbol "Relay_SPDT_Clean_1_1"
+			(pin passive line
+(at -4.7625 4.318 270)
+(length 1.905)
+				(name "A1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at -4.7625 -4.318 90)
+(length 1.905)
+				(name "A2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 4.064 -4.318 90)
+(length 1.4478)
+				(name "COM"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 2.286 4.318 270)
+(length 1.4478)
+				(name "NC"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 5.842 4.318 270)
+(length 1.4478)
+				(name "NO"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "RotaryEncoder_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "SW"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Quadrature rotary encoder with isolated A/B contacts, open common wipers, and slotted rotor"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "RotaryEncoder_Clean_0_1"
+			(polyline
+				(pts
+(xy -5.2 3.05)
+(xy -2.88 3.05)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -2.5 3.05)
+(radius 0.38)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -5.2 -3.05)
+(xy -2.88 -3.05)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -2.5 -3.05)
+(radius 0.38)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -5.2 0)
+(xy -3.85 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -3.85 0)
+(radius 0.25)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.85 0)
+(xy -3.85 1.5)
+(xy -1.85 2.22)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.85 0)
+(xy -3.85 -1.5)
+(xy -1.85 -2.22)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.75 0)
+(xy -2.12 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.52 0)
+(xy -0.89 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 1.65 0)
+(radius 1.85)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(rectangle
+(start 1.38 -1.14)
+(end 1.92 1.14)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(arc
+(start 3.397712 -2.376553)
+(mid 4.6 0)
+(end 3.397712 2.376553)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 4.042396 2.408804)
+(xy 3.299619 2.445661)
+(xy 3.612041 1.770777)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 4.042396 -2.408804)
+(xy 3.299619 -2.445661)
+(xy 3.612041 -1.770777)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+		(symbol "RotaryEncoder_Clean_1_1"
+			(pin passive line
+(at -5.2 3.05 0)
+(length 2.32)
+				(name "A"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at -5.2 0 0)
+(length 1.35)
+				(name "C"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at -5.2 -3.05 0)
+(length 2.32)
+				(name "B"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "SW_DPDT_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "SW"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPDT_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Ganged DPDT switch with circular contacts and vertical linkage dashes"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "SW_DPDT_Clean_0_1"
+			(circle
+(center -2.032 3.048)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.81 3.048)
+(xy -2.4892 3.048)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.032 4.572)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.4892 4.572)
+(xy 3.81 4.572)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.032 1.524)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.4892 1.524)
+(xy 3.81 1.524)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.6 3.228)
+(xy 1.62 4.428)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -2.032 -3.048)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.81 -3.048)
+(xy -2.4892 -3.048)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.032 -1.524)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.4892 -1.524)
+(xy 3.81 -1.524)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.032 -4.572)
+(radius 0.4572)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.4892 -4.572)
+(xy 3.81 -4.572)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.6 -2.868)
+(xy 1.62 -1.668)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0 3.556)
+(xy 0 2.667)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0 1.651)
+(xy 0 0.635)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0 -0.381)
+(xy 0 -1.397)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0 -2.032)
+(xy 0 -2.413)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+		(symbol "SW_DPDT_Clean_1_1"
+			(pin passive line
+(at -3.81 3.048 0)
+(length 1.3208)
+				(name "COM"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 3.81 4.572 180)
+(length 1.3208)
+				(name "NC"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 3.81 1.524 180)
+(length 1.3208)
+				(name "NO"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at -3.81 -3.048 0)
+(length 1.3208)
+				(name "COM"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 3.81 -1.524 180)
+(length 1.3208)
+				(name "NC"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 3.81 -4.572 180)
+(length 1.3208)
+				(name "NO"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "D_Laser_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "D"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Laser_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Laser diode with outward emission arrows and 8-ray coherent optical star"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "D_Laser_Clean_0_1"
+			(polyline
+				(pts
+(xy 1.874 1.524)
+(xy 0.35 3.048)
+(xy 0.35 2.54)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.35 3.048)
+(xy 0.858 3.048)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.524 1.27)
+(xy -1.524 -1.27)
+				)
+				(stroke
+(width 0.2032)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.604 1.524)
+(xy -0.92 3.048)
+(xy -0.92 2.54)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -0.92 3.048)
+(xy -0.412 3.048)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.016 1.27)
+(xy 1.016 -1.27)
+(xy -1.524 0)
+(xy 1.016 1.27)
+				)
+				(stroke
+(width 0.2032)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.54 0)
+(xy -5.08 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -4.07 2.25)
+(xy -2.23 2.25)
+				)
+				(stroke
+(width 0.127)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.15 1.33)
+(xy -3.15 3.17)
+				)
+				(stroke
+(width 0.127)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.87 1.53)
+(xy -2.43 2.97)
+				)
+				(stroke
+(width 0.127)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -3.87 2.97)
+(xy -2.43 1.53)
+				)
+				(stroke
+(width 0.127)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+		(symbol "D_Laser_Clean_1_1"
+			(pin passive line
+(at 5.08 0 180)
+(length 2.54)
+				(name "A"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at -7.62 0 0)
+(length 2.54)
+				(name "K"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "DIAC_Clean"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "D"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIAC_Clean"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "DIAC with filled antiparallel triangles and explicit terminal bars"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "DIAC_Clean_0_1"
+			(polyline
+				(pts
+(xy -1.27 0)
+(xy -1.27 2.54)
+(xy 1.27 1.27)
+(xy -1.27 0)
+				)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.27 0)
+(xy 1.27 -2.54)
+(xy -1.27 -1.27)
+(xy 1.27 0)
+				)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.27 -2.54)
+(xy -1.27 2.54)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.27 -2.54)
+(xy 1.27 2.54)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+		(symbol "DIAC_Clean_1_1"
+			(pin passive line
+(at -3.81 0 0)
+(length 2.54)
+				(name "A1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+(at 3.81 0 180)
+(length 2.54)
+				(name "A2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "IC_Traces"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "U"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IC_Traces"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Generic integrated circuit with 45-degree routed PCB traces and via pads"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "IC_Traces_0_1"
+			(rectangle
+(start -1.95 1.95)
+(end 1.95 -1.95)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(rectangle
+(start -0.92 0.92)
+(end 0.92 -0.92)
+				(stroke
+(width 0.127)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -1.42 1.42)
+(radius 0.22)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(polyline
+				(pts
+(xy 0 1.95)
+(xy 0 4.25)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 0 4.65)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.05 1.95)
+(xy -1.05 2.8)
+(xy -1.817157 3.567157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -2.1 3.85)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.05 1.95)
+(xy 1.05 2.8)
+(xy 1.817157 3.567157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.1 3.85)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.95 0)
+(xy -4.25 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -4.65 0)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.95 -1.05)
+(xy -2.8 -1.05)
+(xy -3.567157 -1.817157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -3.85 -2.1)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.95 1.05)
+(xy -2.8 1.05)
+(xy -3.567157 1.817157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -3.85 2.1)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0 -1.95)
+(xy 0 -4.25)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 0 -4.65)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.05 -1.95)
+(xy 1.05 -2.8)
+(xy 1.817157 -3.567157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 2.1 -3.85)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.05 -1.95)
+(xy -1.05 -2.8)
+(xy -1.817157 -3.567157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -2.1 -3.85)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.95 0)
+(xy 4.25 0)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 4.65 0)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.95 1.05)
+(xy 2.8 1.05)
+(xy 3.567157 1.817157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 3.85 2.1)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.95 -1.05)
+(xy 2.8 -1.05)
+(xy 3.567157 -1.817157)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center 3.85 -2.1)
+(radius 0.4)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+	)
+	(symbol "IC_QFP"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "U"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IC_QFP"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Generic 16-lead Quad Flat Package (QFP/QFN) integrated circuit"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "IC_QFP_0_1"
+			(polyline
+				(pts
+(xy -2.55 1.87)
+(xy -1.87 2.55)
+(xy 2.55 2.55)
+(xy 2.55 -2.55)
+(xy -2.55 -2.55)
+(xy -2.55 1.87)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(rectangle
+(start -0.95 0.95)
+(end 0.95 -0.95)
+				(stroke
+(width 0.127)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -1.6 1.6)
+(radius 0.27)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.35 2.55)
+(xy -1.35 3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -1.35 -2.55)
+(xy -1.35 -3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.55 -1.35)
+(xy -3.95 -1.35)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.55 -1.35)
+(xy 3.95 -1.35)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -0.45 2.55)
+(xy -0.45 3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -0.45 -2.55)
+(xy -0.45 -3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.55 -0.45)
+(xy -3.95 -0.45)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.55 -0.45)
+(xy 3.95 -0.45)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.45 2.55)
+(xy 0.45 3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 0.45 -2.55)
+(xy 0.45 -3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.55 0.45)
+(xy -3.95 0.45)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.55 0.45)
+(xy 3.95 0.45)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.35 2.55)
+(xy 1.35 3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 1.35 -2.55)
+(xy 1.35 -3.95)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.55 1.35)
+(xy -3.95 1.35)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.55 1.35)
+(xy 3.95 1.35)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+	)
+	(symbol "IC_DIP8"
+		(pin_numbers
+(hide yes)
+		)
+		(pin_names
+(offset 0)
+(hide yes)
+		)
+(in_bom yes)
+(on_board yes)
+		(property "Reference" "U"
+(at 0 5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IC_DIP8"
+(at 0 -5.08 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(property "Description" "Generic 8-pin Dual In-Line Package (DIP-8) integrated circuit"
+(at 0 0 0)
+			(effects
+				(font
+(size 1.27 1.27)
+				)
+(hide yes)
+			)
+		)
+		(symbol "IC_DIP8_0_1"
+			(polyline
+				(pts
+(xy -2.15 3.6)
+(xy -0.82 3.6)
+					(arc
+(start -0.82 3.6)
+(mid 0 2.78)
+(end 0.82 3.6)
+					)
+(xy 0.82 3.6)
+(xy 2.15 3.6)
+(xy 2.15 -3.6)
+(xy -2.15 -3.6)
+(xy -2.15 3.6)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(circle
+(center -1.35 2.62)
+(radius 0.25)
+				(stroke
+(width 0)
+(type none)
+				)
+				(fill
+(type outline)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.15 2.4)
+(xy -3.55 2.4)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.15 2.4)
+(xy 3.55 2.4)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.15 0.8)
+(xy -3.55 0.8)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.15 0.8)
+(xy 3.55 0.8)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.15 -0.8)
+(xy -3.55 -0.8)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.15 -0.8)
+(xy 3.55 -0.8)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy -2.15 -2.4)
+(xy -3.55 -2.4)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+			(polyline
+				(pts
+(xy 2.15 -2.4)
+(xy 3.55 -2.4)
+				)
+				(stroke
+(width 0)
+(type default)
+				)
+				(fill
+(type none)
+				)
+			)
+		)
+	)
+)

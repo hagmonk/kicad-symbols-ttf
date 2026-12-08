@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "glyphs": {
+    "sym_resistor": {
+      "contours": 1,
+      "points": 20,
+      "bounds": [
+        234,
+        346,
+        1814,
+        882
+      ],
+      "signed_area": -133414.0,
+      "outline_sha256": "d302252e0572929e3417e82744c55dbb4b1c28299c2b8860f76f07e36957c0ca"
+    },
+    "sym_resistor_variable": {
+      "contours": 3,
+      "points": 41,
+      "bounds": [
+        234,
+        126,
+        1814,
+        1115
+      ],
+      "signed_area": -194434.0,
+      "outline_sha256": "3eee8501c482e5f9abe55c7861a72709c0abaadcba83b561e0b511c2c6205109"
+    },
+    "sym_capacitor_polarized": {
+      "contours": 3,
+      "points": 40,
+      "bounds": [
+        554,
+        111,
+        1494,
+        1117
+      ],
+      "signed_area": -173052.0,
+      "outline_sha256": "fa4269b60b3d6350381eb4eaf53a71b6d60fd548fa6b71ec45561872a0c4ba86"
+    },
+    "sym_diode_open": {
+      "contours": 2,
+      "points": 19,
+      "bounds": [
+        465,
+        302,
+        1583,
+        926
+      ],
+      "signed_area": -113054.0,
+      "outline_sha256": "d5895cfcad89e1c39c74066cf0f5ea30e473c0ac62063d501a508e09a0844662"
+    },
+    "sym_diode_zener": {
+      "contours": 1,
+      "points": 20,
+      "bounds": [
+        465,
+        315,
+        1583,
+        893
+      ],
+      "signed_area": -204042.0,
+      "outline_sha256": "af330d4432716cddacef7d98fe432bde86f173f11577822f9719029dd5c28e46"
+    },
+    "sym_led": {
+      "contours": 3,
+      "points": 36,
+      "bounds": [
+        242,
+        223,
+        1826,
+        1025
+      ],
+      "signed_area": -261541.0,
+      "outline_sha256": "d987b9550b0479ce1bf789abbed836f6bf8de9a91d7e5c9a998c5ab99b8b6610"
+    },
+    "sym_led_dual": {
+      "contours": 6,
+      "points": 142,
+      "bounds": [
+        234,
+        -103,
+        1814,
+        1331
+      ],
+      "signed_area": -328049.0,
+      "outline_sha256": "b98d86f5f85a2a342e323ddf51c8ae3bd9583633158da35c43251f7389195748"
+    },
+    "sym_bridge_rectifier": {
+      "contours": 2,
+      "points": 124,
+      "bounds": [
+        234,
+        -176,
+        1814,
+        1404
+      ],
+      "signed_area": -197972.7,
+      "outline_sha256": "63e9d77f26ccc5a7d6a9f675d5313da072249ddfb5bfc3162d6468cc50838acd"
+    },
+    "sym_optocoupler": {
+      "contours": 6,
+      "points": 84,
+      "bounds": [
+        234,
+        163,
+        1814,
+        1065
+      ],
+      "signed_area": -211087.5,
+      "outline_sha256": "42f5d17c075fb65e3c65ae1c7044b644e0cc15935842a64ce40ef17eb1dbc829"
+    },
+    "sym_nmos": {
+      "contours": 3,
+      "points": 150,
+      "bounds": [
+        234,
+        -123,
+        1833,
+        1351
+      ],
+      "signed_area": -341940.8,
+      "outline_sha256": "d173fd988cd739c41ff8b58f3fb4e51f85dd9bfb725fd2c04634619eb2d75dce"
+    },
+    "sym_npn": {
+      "contours": 4,
+      "points": 91,
+      "bounds": [
+        234,
+        -135,
+        1834,
+        1363
+      ],
+      "signed_area": -293725.5,
+      "outline_sha256": "58609d4256f7d8d4e8826fea82e9d5cf6ef8a80873802fd709bd93a437ca3b9e"
+    },
+    "sym_igbt": {
+      "contours": 3,
+      "points": 99,
+      "bounds": [
+        291,
+        -176,
+        1777,
+        1404
+      ],
+      "signed_area": -336796.8,
+      "outline_sha256": "442345f9e3e0c6d7fe5bbd692609f0d19e64764da79ded962eaf4b0dc4688acc"
+    },
+    "sym_thermistor_ntc": {
+      "contours": 6,
+      "points": 96,
+      "bounds": [
+        234,
+        119,
+        1814,
+        1108
+      ],
+      "signed_area": -191624.5,
+      "outline_sha256": "ebe7292940259f59256c3fc91faee6febcfee2c06d2666d18d0527d17ef68618"
+    },
+    "sym_varistor": {
+      "contours": 1,
+      "points": 30,
+      "bounds": [
+        234,
+        199,
+        1814,
+        1020
+      ],
+      "signed_area": -179876.0,
+      "outline_sha256": "e5b5df4e6fa857aa1dce5ff707b1d1cd03fbcd2b120e02b57db04ef023f6fbbe"
+    },
+    "sym_gnd": {
+      "contours": 3,
+      "points": 16,
+      "bounds": [
+        745,
+        315,
+        1303,
+        893
+      ],
+      "signed_area": -46120.0,
+      "outline_sha256": "dcdbf656e87385201d34bea2da5d89df66f8504015e55bf940621dd17ce685ee"
+    },
+    "sym_gnd_signal": {
+      "contours": 2,
+      "points": 11,
+      "bounds": [
+        696,
+        306,
+        1352,
+        893
+      ],
+      "signed_area": -64583.0,
+      "outline_sha256": "f1a6e5570b50ef4c2620dd801e66fd563bccbf6ab578959511e028305738fd98"
+    },
+    "sym_gnd_power": {
+      "contours": 1,
+      "points": 24,
+      "bounds": [
+        754,
+        384,
+        1303,
+        838
+      ],
+      "signed_area": -61134.0,
+      "outline_sha256": "637094de091c3391cfeb0125c0cae117bb31c9301e9dc14ce647acd94d2d2aa2"
+    },
+    "sym_gnd_digital": {
+      "contours": 1,
+      "points": 8,
+      "bounds": [
+        745,
+        390,
+        1303,
+        838
+      ],
+      "signed_area": -75936.0,
+      "outline_sha256": "dc2e44236ed098b3673a3e60636309f2eb82587e7463be63310dbf89b0d7ccf4"
+    },
+    "sym_source_dc": {
+      "contours": 7,
+      "points": 86,
+      "bounds": [
+        477,
+        -176,
+        1571,
+        1404
+      ],
+      "signed_area": -190213.3,
+      "outline_sha256": "b12021a2cd1323909fd2e09c3427f31f4723e3a67ee3b8002cb264194272c738"
+    },
+    "sym_rotary_encoder": {
+      "contours": 11,
+      "points": 156,
+      "bounds": [
+        234,
+        45,
+        1830,
+        1183
+      ],
+      "signed_area": -230406.3,
+      "outline_sha256": "5b5912495b3e17a434f48c3577b0850e7a0ab933df8cfe13b019c3d0a780a572"
+    },
+    "sym_relay_spdt": {
+      "contours": 12,
+      "points": 112,
+      "bounds": [
+        222,
+        100,
+        1827,
+        1128
+      ],
+      "signed_area": -152603.6,
+      "outline_sha256": "fd4d1f63ec12278a9aaf5a44e9e1a3e2f444522ccd7164a7f101a8af97beab57"
+    },
+    "sym_opamp": {
+      "contours": 4,
+      "points": 33,
+      "bounds": [
+        234,
+        -38,
+        1814,
+        1266
+      ],
+      "signed_area": -116619.5,
+      "outline_sha256": "c0b9489e435c00f6a118d2131a0c9ac7e9b983cd677b74d22c0b17fe26708895"
+    },
+    "sym_comparator": {
+      "contours": 6,
+      "points": 51,
+      "bounds": [
+        234,
+        -38,
+        1814,
+        1266
+      ],
+      "signed_area": -124477.0,
+      "outline_sha256": "805e5797d9011a35ef967f46a5ce0c0a2955aa2a924910db9b206933be986c32"
+    },
+    "sym_gate_buffer": {
+      "contours": 2,
+      "points": 13,
+      "bounds": [
+        234,
+        -65,
+        1814,
+        1293
+      ],
+      "signed_area": -113190.0,
+      "outline_sha256": "d27886883b3b3862c561424b0d72e01c698d670bf20055986b59a15aa24b7935"
+    },
+    "sym_gate_schmitt": {
+      "contours": 5,
+      "points": 65,
+      "bounds": [
+        234,
+        -5,
+        1814,
+        1233
+      ],
+      "signed_area": -136218.8,
+      "outline_sha256": "a3d8d85924d1bcf96e415d06f266e0636f4e8cbd92d8f183ebf73c4db97a2829"
+    },
+    "sym_gate_nand": {
+      "contours": 3,
+      "points": 78,
+      "bounds": [
+        234,
+        123,
+        1814,
+        1105
+      ],
+      "signed_area": -115056.2,
+      "outline_sha256": "c257f3a992421ee804e89ad528042672c83e0f5a308c49fcc2fc6912a4349cb1"
+    },
+    "sym_esd": {
+      "contours": 4,
+      "points": 115,
+      "bounds": [
+        388,
+        102,
+        1661,
+        1138
+      ],
+      "signed_area": -477654.5,
+      "outline_sha256": "87bdce3891c5140fa2ae6367e16b67b302f88b482eee1e241adffbc99f9e4b87"
+    },
+    "c_2393": {
+      "contours": 4,
+      "points": 16,
+      "bounds": [
+        183,
+        387,
+        1159,
+        809
+      ],
+      "signed_area": -91560.0,
+      "outline_sha256": "ba2ab5d8b5e2986484ce0e5f680762e824f4229f19526ed89fa7ea183bb892bd"
+    },
+    "c_23E6": {
+      "contours": 1,
+      "points": 66,
+      "bounds": [
+        155,
+        289,
+        1187,
+        882
+      ],
+      "signed_area": -89944.0,
+      "outline_sha256": "eb37a98b5879977a1ebbddae61fa5123e6764145c33f1e0aadb6f90ce1019904"
+    },
+    "sym_nmos_bare": {
+      "contours": 2,
+      "points": 81,
+      "bounds": [
+        270,
+        -84,
+        1778,
+        1313
+      ],
+      "signed_area": -246232.3,
+      "outline_sha256": "7266846bf0e6b692425ec3e840f2d69b1307ccd92a00e57cffbca34613fa0587"
+    },
+    "sym_npn_bare": {
+      "contours": 1,
+      "points": 26,
+      "bounds": [
+        395,
+        -84,
+        1673,
+        1313
+      ],
+      "signed_area": -158953.0,
+      "outline_sha256": "8896b7457108317686e3b43db38310b37222b1aa2b1589ef65997e1d5f095718"
+    },
+    "sym_igbt_bare": {
+      "contours": 2,
+      "points": 30,
+      "bounds": [
+        395,
+        -84,
+        1673,
+        1313
+      ],
+      "signed_area": -186433.0,
+      "outline_sha256": "c6d10b06dba7f01a86eef9fc4507dab547f15824ae11e09222fffb59c32f846c"
+    },
+    "sym_phototransistor": {
+      "contours": 5,
+      "points": 102,
+      "bounds": [
+        243,
+        -176,
+        1811,
+        1417
+      ],
+      "signed_area": -295328.3,
+      "outline_sha256": "bc623dbdd23ef958e45827ba8da2e551ac3d7ad672b995009810a9c6ab026c21"
+    },
+    "sym_phototransistor_bare": {
+      "contours": 3,
+      "points": 40,
+      "bounds": [
+        352,
+        -176,
+        1702,
+        1418
+      ],
+      "signed_area": -180519.0,
+      "outline_sha256": "b1c1948ac1d4ccb341dba7cc8aeb002b9c421fc5484212754e0a71d1cb4a075e"
+    },
+    "sym_ic": {
+      "contours": 17,
+      "points": 308,
+      "bounds": [
+        219,
+        -191,
+        1829,
+        1419
+      ],
+      "signed_area": -350801.2,
+      "outline_sha256": "4f1ca2515fa5ad94d98efe24e7e2d70f63dc163d363dfe59346e223ee2523f52"
+    },
+    "sym_ic_qfp": {
+      "contours": 5,
+      "points": 94,
+      "bounds": [
+        234,
+        -176,
+        1814,
+        1404
+      ],
+      "signed_area": -364170.7,
+      "outline_sha256": "df90efea1e05b67f6b2b2c1c652f5a58fde8c69ec74ed918ba3e9c04730c91cd"
+    },
+    "sym_ic_dip": {
+      "contours": 3,
+      "points": 82,
+      "bounds": [
+        245,
+        -196,
+        1803,
+        1424
+      ],
+      "signed_area": -311621.5,
+      "outline_sha256": "73b07fdf580bb9901015df97025566aae3c1ec8235946e6f471b76d316e16d29"
+    },
+    "sym_capacitor": {
+      "contours": 2,
+      "points": 16,
+      "bounds": [
+        577,
+        167,
+        1471,
+        1061
+      ],
+      "signed_area": -151672.0,
+      "outline_sha256": "75233c38277ba35a0953ddb81164ef76ca0881604963b602fd2c4994582c429b"
+    },
+    "sym_triac": {
+      "contours": 2,
+      "points": 30,
+      "bounds": [
+        465,
+        35,
+        1583,
+        1173
+      ],
+      "signed_area": -422682.0,
+      "outline_sha256": "4cabda5e2bcbf13aef8b53cb47375b9d8c6a1c152831af08b3f2c723dcae38d1"
+    }
+  }
+}

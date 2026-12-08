@@ -1,0 +1,1874 @@
+{
+  "schema_version": 1,
+  "font_family": "KiCad Symbols",
+  "font_style": "Regular",
+  "version": "1.300",
+  "symbols": [
+    {
+      "id": "resistor",
+      "title": "Resistor (US/IEEE)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_US",
+      "codepoint": "U+E000",
+      "ligatures": [
+        "resistor",
+        "res",
+        "r_us"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "resistor_iec",
+      "title": "Resistor (IEC)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R",
+      "codepoint": "U+E001",
+      "ligatures": [
+        "resistor_iec",
+        "res_iec"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "potentiometer",
+      "title": "Potentiometer (US/IEEE)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_Potentiometer_US",
+      "codepoint": "U+E002",
+      "ligatures": [
+        "potentiometer",
+        "pot"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "potentiometer_iec",
+      "title": "Potentiometer (IEC)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_Potentiometer",
+      "codepoint": "U+E003",
+      "ligatures": [
+        "potentiometer_iec",
+        "pot_iec"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "resistor_variable",
+      "title": "Variable Resistor / Rheostat",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_Variable_US",
+      "codepoint": "U+E004",
+      "ligatures": [
+        "resistor_variable",
+        "rheostat",
+        "rvar"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "resistor_trim",
+      "title": "Trimmer Potentiometer",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_Potentiometer_Trim_US",
+      "codepoint": "U+E005",
+      "ligatures": [
+        "trimmer",
+        "trimpot",
+        "resistor_trim"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "photoresistor",
+      "title": "Photoresistor (LDR)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_Photo",
+      "codepoint": "U+E006",
+      "ligatures": [
+        "photoresistor",
+        "ldr"
+      ],
+      "rotate_deg": -90
+    },
+    {
+      "id": "shunt",
+      "title": "Current Shunt Resistor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "R_Shunt_US",
+      "codepoint": "U+E007",
+      "ligatures": [
+        "shunt",
+        "r_shunt"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "capacitor",
+      "title": "Capacitor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "C",
+      "codepoint": "U+E008",
+      "ligatures": [
+        "capacitor",
+        "cap"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "capacitor_polarized",
+      "title": "Polarized Capacitor (US/IEEE)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "C_Polarized_US",
+      "codepoint": "U+E009",
+      "ligatures": [
+        "capacitor_polarized",
+        "cap_pol",
+        "electrolytic",
+        "ecap"
+      ]
+    },
+    {
+      "id": "capacitor_polarized_iec",
+      "title": "Polarized Capacitor (IEC)",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "C_Polarized",
+      "codepoint": "U+E00A",
+      "ligatures": [
+        "capacitor_polarized_iec",
+        "cap_pol_iec"
+      ]
+    },
+    {
+      "id": "capacitor_variable",
+      "title": "Variable Capacitor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "C_Variable",
+      "codepoint": "U+E00B",
+      "ligatures": [
+        "capacitor_variable",
+        "cap_var"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "capacitor_feedthrough",
+      "title": "Feedthrough Capacitor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "C_Feedthrough",
+      "codepoint": "U+E00C",
+      "ligatures": [
+        "capacitor_feedthrough",
+        "feedthrough"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "inductor",
+      "title": "Inductor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "L",
+      "codepoint": "U+E00D",
+      "ligatures": [
+        "inductor",
+        "ind",
+        "coil"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "inductor_core",
+      "title": "Magnetic-Core Inductor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "L_Iron",
+      "codepoint": "U+E00E",
+      "ligatures": [
+        "inductor_core",
+        "ind_core",
+        "inductor_iron"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "inductor_ferrite",
+      "title": "Ferrite-Core Inductor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "L_Ferrite",
+      "codepoint": "U+E00F",
+      "ligatures": [
+        "inductor_ferrite",
+        "ind_ferrite"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "ferrite_bead",
+      "title": "Ferrite Bead",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "FerriteBead",
+      "codepoint": "U+E010",
+      "ligatures": [
+        "ferrite_bead",
+        "ferrite",
+        "bead"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "coupled_inductor",
+      "title": "Coupled Inductor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "L_Coupled",
+      "codepoint": "U+E011",
+      "ligatures": [
+        "coupled_inductor",
+        "coupled"
+      ]
+    },
+    {
+      "id": "common_mode_choke",
+      "title": "Common-Mode Choke",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "Filter_EMI_CommonMode",
+      "codepoint": "U+E012",
+      "ligatures": [
+        "common_mode_choke",
+        "cmc",
+        "choke"
+      ]
+    },
+    {
+      "id": "transformer",
+      "title": "Transformer",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "Transformer_1P_1S",
+      "codepoint": "U+E013",
+      "ligatures": [
+        "transformer",
+        "xfmr"
+      ]
+    },
+    {
+      "id": "memristor",
+      "title": "Memristor",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "Memristor",
+      "codepoint": "U+E014",
+      "ligatures": [
+        "memristor"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "crystal",
+      "title": "Quartz Crystal",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "Crystal",
+      "codepoint": "U+E015",
+      "ligatures": [
+        "crystal",
+        "xtal",
+        "quartz"
+      ]
+    },
+    {
+      "id": "resonator",
+      "title": "Ceramic Resonator",
+      "category": "Passives",
+      "library": "Device.kicad_sym",
+      "symbol": "Resonator",
+      "codepoint": "U+E016",
+      "ligatures": [
+        "resonator"
+      ]
+    },
+    {
+      "id": "diode",
+      "title": "Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Filled",
+      "codepoint": "U+E020",
+      "ligatures": [
+        "diode",
+        "rectifier_diode"
+      ],
+      "rotate_deg": 180
+    },
+    {
+      "id": "diode_open",
+      "title": "Diode (Unfilled / IEC)",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D",
+      "codepoint": "U+E021",
+      "ligatures": [
+        "diode_open",
+        "diode_iec"
+      ],
+      "rotate_deg": 180,
+      "fill_diode_triangles": false
+    },
+    {
+      "id": "diode_schottky",
+      "title": "Schottky Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Schottky_Filled",
+      "codepoint": "U+E022",
+      "ligatures": [
+        "schottky",
+        "diode_schottky"
+      ],
+      "rotate_deg": 180
+    },
+    {
+      "id": "diode_zener",
+      "title": "Zener Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Zener_Filled",
+      "codepoint": "U+E023",
+      "ligatures": [
+        "zener",
+        "diode_zener"
+      ],
+      "rotate_deg": 180
+    },
+    {
+      "id": "diode_tvs",
+      "title": "Bidirectional TVS Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_TVS_Filled",
+      "codepoint": "U+E024",
+      "ligatures": [
+        "tvs",
+        "diode_tvs"
+      ]
+    },
+    {
+      "id": "diode_varactor",
+      "title": "Varactor / Varicap Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Capacitance_Filled",
+      "codepoint": "U+E025",
+      "ligatures": [
+        "varactor",
+        "varicap",
+        "diode_varactor"
+      ],
+      "rotate_deg": 180
+    },
+    {
+      "id": "diode_tunnel",
+      "title": "Tunnel Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Tunnel_Filled",
+      "codepoint": "U+E026",
+      "ligatures": [
+        "tunnel_diode",
+        "diode_tunnel"
+      ],
+      "rotate_deg": 180
+    },
+    {
+      "id": "led",
+      "title": "Light-Emitting Diode (LED)",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "LED_Filled",
+      "codepoint": "U+E027",
+      "ligatures": [
+        "led",
+        "light_diode"
+      ],
+      "rotate_deg": 180
+    },
+    {
+      "id": "led_dual",
+      "title": "Bidirectional Dual LED",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "LED_Dual_Bidirectional",
+      "codepoint": "U+E028",
+      "ligatures": [
+        "led_dual",
+        "bicolor_led"
+      ]
+    },
+    {
+      "id": "photodiode",
+      "title": "Photodiode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Photo_Filled",
+      "codepoint": "U+E029",
+      "ligatures": [
+        "photodiode",
+        "pd"
+      ],
+      "mirror_x": true
+    },
+    {
+      "id": "laser_diode",
+      "title": "Laser Diode",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Laser_1A3C",
+      "codepoint": "U+E02A",
+      "ligatures": [
+        "laser_diode",
+        "laser"
+      ],
+      "mirror_x": true,
+      "override_symbol": "D_Laser_Clean"
+    },
+    {
+      "id": "bridge_rectifier",
+      "title": "Bridge Rectifier",
+      "category": "Diodes & Optoelectronics",
+      "library": "Device.kicad_sym",
+      "symbol": "D_Bridge_+-AA",
+      "codepoint": "U+E02B",
+      "ligatures": [
+        "bridge_rectifier",
+        "bridge",
+        "graetz"
+      ]
+    },
+    {
+      "id": "optocoupler",
+      "title": "Optocoupler / Optoisolator",
+      "category": "Diodes & Optoelectronics",
+      "library": "Isolator.kicad_sym",
+      "symbol": "PC817",
+      "codepoint": "U+E02C",
+      "ligatures": [
+        "optocoupler",
+        "opto",
+        "isolator"
+      ],
+      "stub_mm": 1.778
+    },
+    {
+      "id": "nmos",
+      "title": "N-Channel MOSFET",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NMOS",
+      "codepoint": "U+E030",
+      "ligatures": [
+        "nmos",
+        "mosfet",
+        "nfet",
+        "fet"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "pmos",
+      "title": "P-Channel MOSFET",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PMOS",
+      "codepoint": "U+E031",
+      "ligatures": [
+        "pmos",
+        "pfet",
+        "mosfet_p"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "nmos_depletion",
+      "title": "Depletion N-MOSFET",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NMOS_Depletion",
+      "codepoint": "U+E032",
+      "ligatures": [
+        "nmos_depletion",
+        "nmos_dep"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "pmos_depletion",
+      "title": "Depletion P-MOSFET",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PMOS_Depletion",
+      "codepoint": "U+E033",
+      "ligatures": [
+        "pmos_depletion",
+        "pmos_dep"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "npn",
+      "title": "NPN Bipolar Transistor",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NPN",
+      "codepoint": "U+E034",
+      "ligatures": [
+        "npn",
+        "bjt",
+        "transistor"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "pnp",
+      "title": "PNP Bipolar Transistor",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PNP",
+      "codepoint": "U+E035",
+      "ligatures": [
+        "pnp",
+        "bjt_p"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "npn_darlington",
+      "title": "NPN Darlington Pair",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NPN_Darlington",
+      "codepoint": "U+E036",
+      "ligatures": [
+        "npn_darlington",
+        "darlington"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "pnp_darlington",
+      "title": "PNP Darlington Pair",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PNP_Darlington",
+      "codepoint": "U+E037",
+      "ligatures": [
+        "pnp_darlington"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "phototransistor",
+      "title": "NPN Phototransistor",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_Photo_NPN",
+      "codepoint": "U+E038",
+      "ligatures": [
+        "phototransistor",
+        "opto_npn"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "njfet",
+      "title": "N-Channel JFET",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NJFET_GDS",
+      "codepoint": "U+E039",
+      "ligatures": [
+        "njfet",
+        "jfet"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "pjfet",
+      "title": "P-Channel JFET",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PJFET_GDS",
+      "codepoint": "U+E03A",
+      "ligatures": [
+        "pjfet",
+        "jfet_p"
+      ],
+      "stub_mm": 1.143
+    },
+    {
+      "id": "igbt",
+      "title": "N-Channel IGBT",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NIGBT_GCE",
+      "codepoint": "U+E03B",
+      "ligatures": [
+        "igbt",
+        "nigbt"
+      ],
+      "stub_mm": 1.143,
+      "override_symbol": "Q_NIGBT_Clean"
+    },
+    {
+      "id": "nmos_bare",
+      "title": "N-Channel MOSFET (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NMOS",
+      "codepoint": "U+E0A0",
+      "ligatures": [
+        "nmos_bare",
+        "mosfet_bare",
+        "nfet_bare",
+        "fet_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "pmos_bare",
+      "title": "P-Channel MOSFET (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PMOS",
+      "codepoint": "U+E0A1",
+      "ligatures": [
+        "pmos_bare",
+        "pfet_bare",
+        "mosfet_p_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "nmos_depletion_bare",
+      "title": "Depletion N-MOSFET (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NMOS_Depletion",
+      "codepoint": "U+E0A2",
+      "ligatures": [
+        "nmos_depletion_bare",
+        "nmos_dep_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "pmos_depletion_bare",
+      "title": "Depletion P-MOSFET (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PMOS_Depletion",
+      "codepoint": "U+E0A3",
+      "ligatures": [
+        "pmos_depletion_bare",
+        "pmos_dep_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "npn_bare",
+      "title": "NPN Bipolar Transistor (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NPN",
+      "codepoint": "U+E0A4",
+      "ligatures": [
+        "npn_bare",
+        "bjt_bare",
+        "transistor_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "pnp_bare",
+      "title": "PNP Bipolar Transistor (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PNP",
+      "codepoint": "U+E0A5",
+      "ligatures": [
+        "pnp_bare",
+        "bjt_p_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "npn_darlington_bare",
+      "title": "NPN Darlington Pair (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NPN_Darlington",
+      "codepoint": "U+E0A6",
+      "ligatures": [
+        "npn_darlington_bare",
+        "darlington_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "pnp_darlington_bare",
+      "title": "PNP Darlington Pair (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PNP_Darlington",
+      "codepoint": "U+E0A7",
+      "ligatures": [
+        "pnp_darlington_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "phototransistor_bare",
+      "title": "NPN Phototransistor (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_Photo_NPN",
+      "codepoint": "U+E0A8",
+      "ligatures": [
+        "phototransistor_bare",
+        "opto_npn_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635
+    },
+    {
+      "id": "njfet_bare",
+      "title": "N-Channel JFET (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NJFET_GDS",
+      "codepoint": "U+E0A9",
+      "ligatures": [
+        "njfet_bare",
+        "jfet_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 1.27
+    },
+    {
+      "id": "pjfet_bare",
+      "title": "P-Channel JFET (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_PJFET_GDS",
+      "codepoint": "U+E0AA",
+      "ligatures": [
+        "pjfet_bare",
+        "jfet_p_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 1.27
+    },
+    {
+      "id": "igbt_bare",
+      "title": "N-Channel IGBT (Uncircled)",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_NIGBT_GCE",
+      "codepoint": "U+E0AB",
+      "ligatures": [
+        "igbt_bare",
+        "nigbt_bare"
+      ],
+      "strip_enclosing_circle": true,
+      "stub_mm": 0.635,
+      "override_symbol": "Q_NIGBT_Clean"
+    },
+    {
+      "id": "scr",
+      "title": "SCR / Thyristor",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_SCR_KAG",
+      "codepoint": "U+E03C",
+      "ligatures": [
+        "scr",
+        "thyristor"
+      ],
+      "stub_mm": 1.016
+    },
+    {
+      "id": "triac",
+      "title": "TRIAC",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "Q_Triac",
+      "codepoint": "U+E03D",
+      "ligatures": [
+        "triac"
+      ]
+    },
+    {
+      "id": "diac",
+      "title": "DIAC",
+      "category": "Transistors & Thyristors",
+      "library": "Device.kicad_sym",
+      "symbol": "DIAC_Filled",
+      "codepoint": "U+E03E",
+      "ligatures": [
+        "diac"
+      ],
+      "rotate_deg": 90,
+      "override_symbol": "DIAC_Clean"
+    },
+    {
+      "id": "fuse",
+      "title": "Fuse",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Fuse",
+      "codepoint": "U+E040",
+      "unicode_aliases": [
+        "U+23DB"
+      ],
+      "ligatures": [
+        "fuse"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "polyfuse",
+      "title": "Resettable Polyfuse (PPTC)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Polyfuse",
+      "codepoint": "U+E041",
+      "ligatures": [
+        "polyfuse",
+        "ptc_fuse",
+        "resettable_fuse"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "circuit_breaker",
+      "title": "Circuit Breaker (US/IEEE)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "CircuitBreaker_1P_US",
+      "codepoint": "U+E042",
+      "ligatures": [
+        "circuit_breaker",
+        "breaker"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "circuit_breaker_iec",
+      "title": "Circuit Breaker (IEC)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "CircuitBreaker_1P",
+      "codepoint": "U+E043",
+      "ligatures": [
+        "circuit_breaker_iec",
+        "breaker_iec"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "varistor",
+      "title": "Varistor / MOV (US/IEEE)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Varistor_US",
+      "codepoint": "U+E044",
+      "ligatures": [
+        "varistor",
+        "mov"
+      ],
+      "rotate_deg": 90,
+      "omit_texts": [
+        "U"
+      ]
+    },
+    {
+      "id": "varistor_iec",
+      "title": "Varistor / MOV (IEC)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Varistor",
+      "codepoint": "U+E045",
+      "ligatures": [
+        "varistor_iec",
+        "mov_iec"
+      ],
+      "rotate_deg": 90,
+      "override_symbol": "Varistor_Clean"
+    },
+    {
+      "id": "spark_gap",
+      "title": "ESD Spark Gap",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "SparkGap",
+      "codepoint": "U+E046",
+      "ligatures": [
+        "spark_gap",
+        "sparkgap"
+      ],
+      "fill_diode_triangles": false
+    },
+    {
+      "id": "gdt",
+      "title": "Gas Discharge Tube (GDT)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "GDT_2Pin",
+      "codepoint": "U+E047",
+      "ligatures": [
+        "gdt",
+        "gas_tube"
+      ]
+    },
+    {
+      "id": "thermistor_ntc",
+      "title": "NTC Thermistor (US/IEEE)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Thermistor_NTC_US",
+      "codepoint": "U+E048",
+      "ligatures": [
+        "thermistor_ntc",
+        "ntc",
+        "thermistor"
+      ],
+      "rotate_deg": 90,
+      "override_symbol": "Thermistor_NTC_US_Clean"
+    },
+    {
+      "id": "thermistor_ptc",
+      "title": "PTC Thermistor (US/IEEE)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Thermistor_PTC_US",
+      "codepoint": "U+E049",
+      "ligatures": [
+        "thermistor_ptc",
+        "ptc"
+      ],
+      "rotate_deg": 90,
+      "override_symbol": "Thermistor_PTC_US_Clean"
+    },
+    {
+      "id": "thermistor_iec",
+      "title": "Thermistor (IEC)",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Thermistor",
+      "codepoint": "U+E04A",
+      "ligatures": [
+        "thermistor_iec"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "thermocouple",
+      "title": "Thermocouple",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Thermocouple",
+      "codepoint": "U+E04B",
+      "ligatures": [
+        "thermocouple",
+        "tc"
+      ]
+    },
+    {
+      "id": "heater",
+      "title": "Resistive Heater",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "Heater",
+      "codepoint": "U+E04C",
+      "ligatures": [
+        "heater"
+      ],
+      "rotate_deg": 90
+    },
+    {
+      "id": "peltier",
+      "title": "Peltier / Thermoelectric Cooler",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "PeltierElement",
+      "codepoint": "U+E04D",
+      "ligatures": [
+        "peltier",
+        "tec"
+      ]
+    },
+    {
+      "id": "hall_sensor",
+      "title": "Hall-Effect Sensor",
+      "category": "Protection & Sensors",
+      "library": "Device.kicad_sym",
+      "symbol": "HallGenerator",
+      "codepoint": "U+E04E",
+      "ligatures": [
+        "hall_sensor",
+        "hall"
+      ]
+    },
+    {
+      "id": "gnd",
+      "title": "Earth Ground",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "Earth",
+      "codepoint": "U+E050",
+      "unicode_aliases": [
+        "U+23DA"
+      ],
+      "ligatures": [
+        "gnd",
+        "ground",
+        "earth",
+        "earth_gnd"
+      ]
+    },
+    {
+      "id": "gnd_signal",
+      "title": "Signal / Reference Ground (GND)",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "GND",
+      "codepoint": "U+E051",
+      "ligatures": [
+        "gnd_signal",
+        "agnd",
+        "sgnd",
+        "gnd_tri"
+      ]
+    },
+    {
+      "id": "gnd_power",
+      "title": "Power / Chassis Ground (GNDPWR)",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "GNDPWR",
+      "codepoint": "U+E052",
+      "ligatures": [
+        "gnd_power",
+        "gndpwr",
+        "pgnd",
+        "gnd_chassis",
+        "chassis",
+        "cgnd"
+      ]
+    },
+    {
+      "id": "gnd_digital",
+      "title": "Digital Ground (GNDD)",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "GNDD",
+      "codepoint": "U+E053",
+      "ligatures": [
+        "gnd_digital",
+        "gndd",
+        "dgnd",
+        "gnd_bar"
+      ]
+    },
+    {
+      "id": "earth_protective",
+      "title": "Protective Earth (PE)",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "Earth_Protective",
+      "codepoint": "U+E054",
+      "ligatures": [
+        "earth_protective",
+        "protective_earth",
+        "pe"
+      ]
+    },
+    {
+      "id": "earth_clean",
+      "title": "Clean / Noiseless Earth",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "Earth_Clean",
+      "codepoint": "U+E055",
+      "ligatures": [
+        "earth_clean"
+      ]
+    },
+    {
+      "id": "vcc",
+      "title": "Positive Supply Rail (VCC)",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "VCC",
+      "codepoint": "U+E056",
+      "ligatures": [
+        "vcc",
+        "vdd",
+        "supply"
+      ]
+    },
+    {
+      "id": "vdc_rail",
+      "title": "Positive DC Rail (+VDC)",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "+VDC",
+      "codepoint": "U+E057",
+      "ligatures": [
+        "vdc_rail",
+        "dc_rail",
+        "plus_vdc"
+      ]
+    },
+    {
+      "id": "vac_rail",
+      "title": "AC Supply Rail",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "AC",
+      "codepoint": "U+E05E",
+      "ligatures": [
+        "vac_rail",
+        "ac_rail"
+      ]
+    },
+    {
+      "id": "pwr_flag",
+      "title": "Power Flag",
+      "category": "Power, Grounds & Sources",
+      "library": "power.kicad_sym",
+      "symbol": "PWR_FLAG",
+      "codepoint": "U+E05F",
+      "ligatures": [
+        "pwr_flag",
+        "power_flag"
+      ]
+    },
+    {
+      "id": "battery_cell",
+      "title": "Single Battery Cell",
+      "category": "Power, Grounds & Sources",
+      "library": "Device.kicad_sym",
+      "symbol": "Battery_Cell",
+      "codepoint": "U+E058",
+      "ligatures": [
+        "battery_cell",
+        "cell"
+      ]
+    },
+    {
+      "id": "battery",
+      "title": "Multi-Cell Battery",
+      "category": "Power, Grounds & Sources",
+      "library": "Device.kicad_sym",
+      "symbol": "Battery",
+      "codepoint": "U+E059",
+      "ligatures": [
+        "battery",
+        "batt"
+      ]
+    },
+    {
+      "id": "solar_cell",
+      "title": "Solar / Photovoltaic Cell",
+      "category": "Power, Grounds & Sources",
+      "library": "Device.kicad_sym",
+      "symbol": "Solar_Cell",
+      "codepoint": "U+E05A",
+      "ligatures": [
+        "solar_cell",
+        "solar",
+        "pv"
+      ]
+    },
+    {
+      "id": "source_dc",
+      "title": "DC Voltage Source",
+      "category": "Power, Grounds & Sources",
+      "library": "Simulation_SPICE.kicad_sym",
+      "symbol": "VDC",
+      "codepoint": "U+E05B",
+      "ligatures": [
+        "source_dc",
+        "dc_source",
+        "vdc"
+      ]
+    },
+    {
+      "id": "source_ac",
+      "title": "AC Sine Source",
+      "category": "Power, Grounds & Sources",
+      "library": "Simulation_SPICE.kicad_sym",
+      "symbol": "VSIN",
+      "codepoint": "U+E05C",
+      "ligatures": [
+        "source_ac",
+        "ac_source",
+        "vac",
+        "vsin"
+      ]
+    },
+    {
+      "id": "source_current",
+      "title": "Current Source",
+      "category": "Power, Grounds & Sources",
+      "library": "Simulation_SPICE.kicad_sym",
+      "symbol": "IDC",
+      "codepoint": "U+E05D",
+      "ligatures": [
+        "source_current",
+        "current_source",
+        "idc"
+      ]
+    },
+    {
+      "id": "source_pulse",
+      "title": "Pulse / Square-Wave Source",
+      "category": "Power, Grounds & Sources",
+      "library": "Simulation_SPICE.kicad_sym",
+      "symbol": "VPULSE",
+      "codepoint": "U+E092",
+      "ligatures": [
+        "source_pulse",
+        "pulse",
+        "vpulse",
+        "clock_source"
+      ]
+    },
+    {
+      "id": "switch_spst",
+      "title": "Switch (SPST)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_SPST",
+      "codepoint": "U+E060",
+      "ligatures": [
+        "switch_spst",
+        "spst",
+        "switch",
+        "sw"
+      ]
+    },
+    {
+      "id": "switch_spdt",
+      "title": "Switch (SPDT)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_SPDT",
+      "codepoint": "U+E061",
+      "ligatures": [
+        "switch_spdt",
+        "spdt"
+      ],
+      "stub_mm": 1.778,
+      "strip_background_box": true
+    },
+    {
+      "id": "switch_dpst",
+      "title": "Switch (DPST)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_DPST",
+      "codepoint": "U+E062",
+      "ligatures": [
+        "switch_dpst",
+        "dpst"
+      ],
+      "stub_mm": 1.778,
+      "strip_background_box": true
+    },
+    {
+      "id": "switch_dpdt",
+      "title": "Switch (DPDT)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_DPDT_x2",
+      "codepoint": "U+E063",
+      "ligatures": [
+        "switch_dpdt",
+        "dpdt"
+      ],
+      "stub_mm": 1.778,
+      "override_symbol": "SW_DPDT_Clean"
+    },
+    {
+      "id": "pushbutton_no",
+      "title": "Pushbutton (Normally Open)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_Push",
+      "codepoint": "U+E064",
+      "ligatures": [
+        "pushbutton_no",
+        "pushbutton",
+        "push_no",
+        "pb",
+        "btn"
+      ]
+    },
+    {
+      "id": "pushbutton_nc",
+      "title": "Pushbutton (Normally Closed)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_Push_Open",
+      "codepoint": "U+E065",
+      "ligatures": [
+        "pushbutton_nc",
+        "push_nc"
+      ]
+    },
+    {
+      "id": "reed_switch",
+      "title": "Magnetic Reed Switch",
+      "category": "Switches, Relays & Connectors",
+      "library": "Switch.kicad_sym",
+      "symbol": "SW_Reed",
+      "codepoint": "U+E066",
+      "ligatures": [
+        "reed_switch",
+        "reed"
+      ]
+    },
+    {
+      "id": "rotary_encoder",
+      "title": "Rotary Encoder",
+      "category": "Switches, Relays & Connectors",
+      "library": "Device.kicad_sym",
+      "symbol": "RotaryEncoder",
+      "codepoint": "U+E067",
+      "ligatures": [
+        "rotary_encoder",
+        "encoder"
+      ],
+      "stub_mm": 1.778,
+      "override_symbol": "RotaryEncoder_Clean"
+    },
+    {
+      "id": "relay_spst",
+      "title": "Relay (SPST-NO)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Relay.kicad_sym",
+      "symbol": "Relay_SPST-NO",
+      "codepoint": "U+E068",
+      "ligatures": [
+        "relay_spst",
+        "relay"
+      ],
+      "stub_mm": 1.778,
+      "override_symbol": "Relay_SPST_Clean"
+    },
+    {
+      "id": "relay_spdt",
+      "title": "Relay (SPDT)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Relay.kicad_sym",
+      "symbol": "Relay_SPDT",
+      "codepoint": "U+E069",
+      "ligatures": [
+        "relay_spdt"
+      ],
+      "stub_mm": 1.778,
+      "override_symbol": "Relay_SPDT_Clean"
+    },
+    {
+      "id": "solder_jumper",
+      "title": "Solder Jumper (Open)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Jumper.kicad_sym",
+      "symbol": "SolderJumper_2_Open",
+      "codepoint": "U+E06A",
+      "ligatures": [
+        "solder_jumper",
+        "jumper"
+      ]
+    },
+    {
+      "id": "solder_jumper_bridged",
+      "title": "Solder Jumper (Bridged)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Jumper.kicad_sym",
+      "symbol": "SolderJumper_2_Bridged",
+      "codepoint": "U+E06B",
+      "ligatures": [
+        "solder_jumper_bridged",
+        "jumper_bridged"
+      ]
+    },
+    {
+      "id": "test_point",
+      "title": "Test Point",
+      "category": "Switches, Relays & Connectors",
+      "library": "Connector.kicad_sym",
+      "symbol": "TestPoint",
+      "codepoint": "U+E06C",
+      "ligatures": [
+        "test_point",
+        "testpoint",
+        "tp"
+      ]
+    },
+    {
+      "id": "coax",
+      "title": "Coaxial Connector (SMA/BNC)",
+      "category": "Switches, Relays & Connectors",
+      "library": "Connector.kicad_sym",
+      "symbol": "Conn_Coaxial",
+      "codepoint": "U+E06D",
+      "ligatures": [
+        "coax",
+        "bnc",
+        "sma"
+      ]
+    },
+    {
+      "id": "barrel_jack",
+      "title": "DC Barrel Jack",
+      "category": "Switches, Relays & Connectors",
+      "library": "Connector.kicad_sym",
+      "symbol": "Barrel_Jack",
+      "codepoint": "U+E06E",
+      "ligatures": [
+        "barrel_jack",
+        "dc_jack"
+      ],
+      "stub_mm": 1.778
+    },
+    {
+      "id": "ic",
+      "title": "Integrated Circuit (Routed Traces)",
+      "category": "Analog & Logic Gates",
+      "library": "overrides.kicad_sym",
+      "symbol": "IC_Traces",
+      "codepoint": "U+E07A",
+      "ligatures": [
+        "ic",
+        "chip",
+        "mcu",
+        "asic",
+        "soc",
+        "ic_traces"
+      ]
+    },
+    {
+      "id": "ic_qfp",
+      "title": "Quad Flat Package IC (QFP/QFN)",
+      "category": "Analog & Logic Gates",
+      "library": "overrides.kicad_sym",
+      "symbol": "IC_QFP",
+      "codepoint": "U+E07B",
+      "ligatures": [
+        "ic_qfp",
+        "qfp",
+        "qfn",
+        "tqfp",
+        "lqfp",
+        "ic_quad"
+      ]
+    },
+    {
+      "id": "ic_dip",
+      "title": "Dual In-Line Package IC (DIP)",
+      "category": "Analog & Logic Gates",
+      "library": "overrides.kicad_sym",
+      "symbol": "IC_DIP8",
+      "codepoint": "U+E07C",
+      "ligatures": [
+        "ic_dip",
+        "dip",
+        "dip8",
+        "pdip",
+        "soic"
+      ]
+    },
+    {
+      "id": "opamp",
+      "title": "Operational Amplifier",
+      "category": "Analog & Logic Gates",
+      "library": "Simulation_SPICE.kicad_sym",
+      "symbol": "OPAMP",
+      "codepoint": "U+E070",
+      "ligatures": [
+        "opamp",
+        "op_amp"
+      ],
+      "omit_power_pins": true,
+      "input_polarity_marks": true
+    },
+    {
+      "id": "comparator",
+      "title": "Voltage Comparator",
+      "category": "Analog & Logic Gates",
+      "library": "Comparator.kicad_sym",
+      "symbol": "LM2903",
+      "codepoint": "U+E071",
+      "ligatures": [
+        "comparator",
+        "comp"
+      ],
+      "omit_power_pins": true,
+      "input_polarity_marks": true
+    },
+    {
+      "id": "gate_buffer",
+      "title": "Logic Buffer",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G34",
+      "codepoint": "U+E072",
+      "ligatures": [
+        "gate_buffer",
+        "buffer",
+        "buf"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_not",
+      "title": "Inverter (NOT Gate)",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G04",
+      "codepoint": "U+E073",
+      "ligatures": [
+        "gate_not",
+        "not_gate",
+        "inverter",
+        "inv"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_schmitt",
+      "title": "Schmitt-Trigger Inverter",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G14",
+      "codepoint": "U+E074",
+      "ligatures": [
+        "gate_schmitt",
+        "schmitt",
+        "schmitt_trigger"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_and",
+      "title": "AND Gate",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G08",
+      "codepoint": "U+E075",
+      "ligatures": [
+        "gate_and",
+        "and_gate"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_nand",
+      "title": "NAND Gate",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G00",
+      "codepoint": "U+E076",
+      "ligatures": [
+        "gate_nand",
+        "nand_gate",
+        "nand"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_or",
+      "title": "OR Gate",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G32",
+      "codepoint": "U+E077",
+      "ligatures": [
+        "gate_or",
+        "or_gate"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_nor",
+      "title": "NOR Gate",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G02",
+      "codepoint": "U+E078",
+      "ligatures": [
+        "gate_nor",
+        "nor_gate",
+        "nor"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "gate_xor",
+      "title": "XOR Gate",
+      "category": "Analog & Logic Gates",
+      "library": "74xGxx.kicad_sym",
+      "symbol": "74LVC1G86",
+      "codepoint": "U+E079",
+      "ligatures": [
+        "gate_xor",
+        "xor_gate",
+        "xor"
+      ],
+      "omit_power_pins": true
+    },
+    {
+      "id": "speaker",
+      "title": "Loudspeaker",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Speaker",
+      "codepoint": "U+E080",
+      "ligatures": [
+        "speaker",
+        "spk"
+      ]
+    },
+    {
+      "id": "buzzer",
+      "title": "Piezo Buzzer",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Buzzer",
+      "codepoint": "U+E081",
+      "ligatures": [
+        "buzzer",
+        "piezo"
+      ]
+    },
+    {
+      "id": "microphone",
+      "title": "Microphone",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Microphone",
+      "codepoint": "U+E082",
+      "ligatures": [
+        "microphone",
+        "mic"
+      ]
+    },
+    {
+      "id": "lamp",
+      "title": "Indicator Lamp",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Lamp",
+      "codepoint": "U+E083",
+      "ligatures": [
+        "lamp",
+        "bulb"
+      ]
+    },
+    {
+      "id": "lamp_neon",
+      "title": "Neon Lamp",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Lamp_Neon",
+      "codepoint": "U+E084",
+      "ligatures": [
+        "lamp_neon",
+        "neon"
+      ]
+    },
+    {
+      "id": "motor_dc",
+      "title": "DC Motor",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Motor.kicad_sym",
+      "symbol": "Motor_DC",
+      "codepoint": "U+E085",
+      "ligatures": [
+        "motor_dc",
+        "dc_motor",
+        "motor"
+      ]
+    },
+    {
+      "id": "motor_ac",
+      "title": "AC Motor",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Motor.kicad_sym",
+      "symbol": "Motor_AC",
+      "codepoint": "U+E086",
+      "ligatures": [
+        "motor_ac",
+        "ac_motor"
+      ]
+    },
+    {
+      "id": "motor_stepper",
+      "title": "Bipolar Stepper Motor",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Motor.kicad_sym",
+      "symbol": "Stepper_Motor_bipolar",
+      "codepoint": "U+E087",
+      "ligatures": [
+        "motor_stepper",
+        "stepper"
+      ]
+    },
+    {
+      "id": "fan",
+      "title": "Cooling Fan",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Motor.kicad_sym",
+      "symbol": "Fan",
+      "codepoint": "U+E088",
+      "ligatures": [
+        "fan"
+      ]
+    },
+    {
+      "id": "antenna",
+      "title": "Antenna",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Antenna",
+      "codepoint": "U+E089",
+      "ligatures": [
+        "antenna",
+        "ant"
+      ]
+    },
+    {
+      "id": "antenna_dipole",
+      "title": "Dipole Antenna",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Antenna_Dipole",
+      "codepoint": "U+E08A",
+      "ligatures": [
+        "antenna_dipole",
+        "dipole"
+      ]
+    },
+    {
+      "id": "antenna_loop",
+      "title": "Loop Antenna",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Antenna_Loop",
+      "codepoint": "U+E08B",
+      "ligatures": [
+        "antenna_loop",
+        "loop_antenna"
+      ]
+    },
+    {
+      "id": "ammeter",
+      "title": "Ammeter",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Ammeter_DC",
+      "codepoint": "U+E08C",
+      "ligatures": [
+        "ammeter",
+        "amp_meter"
+      ]
+    },
+    {
+      "id": "voltmeter",
+      "title": "Voltmeter",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Voltmeter_DC",
+      "codepoint": "U+E08D",
+      "ligatures": [
+        "voltmeter",
+        "volt_meter"
+      ]
+    },
+    {
+      "id": "ohmmeter",
+      "title": "Ohmmeter",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Ohmmeter",
+      "codepoint": "U+E08E",
+      "ligatures": [
+        "ohmmeter",
+        "ohm_meter"
+      ]
+    },
+    {
+      "id": "oscilloscope",
+      "title": "Oscilloscope",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Device.kicad_sym",
+      "symbol": "Oscilloscope",
+      "codepoint": "U+E08F",
+      "ligatures": [
+        "oscilloscope",
+        "scope"
+      ]
+    },
+    {
+      "id": "esd",
+      "title": "ESD Susceptibility",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Graphic.kicad_sym",
+      "symbol": "SYM_ESD_Small",
+      "codepoint": "U+E090",
+      "ligatures": [
+        "esd"
+      ]
+    },
+    {
+      "id": "high_voltage",
+      "title": "High Voltage / Electric Shock",
+      "category": "Transducers, RF, Motors & Safety",
+      "library": "Graphic.kicad_sym",
+      "symbol": "SYM_Flash_Small",
+      "codepoint": "U+E091",
+      "ligatures": [
+        "high_voltage",
+        "hv",
+        "flash"
+      ]
+    }
+  ]
+}
